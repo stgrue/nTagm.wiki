@@ -97,6 +97,8 @@ Under `inputs`, specify a list of inputs using indices starting with 0. You can 
 
 Under `outputs`, give a list of outputs, specifying a vocabulary file for each.
 
+***
+
 A ***vocabulary file*** consists exactly one possible label in each line. The program then converts the line number of each label to a one-hot encoding during training.
 
 If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look something like this:
