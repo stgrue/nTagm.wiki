@@ -1,6 +1,6 @@
 A typical example of a configuration file looks like this:
 
-```
+```yaml
 model:
   inputs:
     0:
