@@ -83,7 +83,15 @@ test_data:
 
 # Parameters
 ## Model
-Under `model`, the structure
+`model` is the main part of the configuration file. It contains information about the following:
+* Which inputs to use, as well as their type
+* Which outputs to produce, as well as 
+* The structure of the recurrent neural network.
+
+### Inputs and Outputs
+
+### RNN parameters
+
 ## Data
 Three data sources must be specified: `training_data`, `development_data`, and `test_data`; for each of these, specify the files to load input and output sequences from.
 
