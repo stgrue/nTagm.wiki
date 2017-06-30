@@ -5,7 +5,7 @@ model:
   inputs:
     0:
       type: embeddings
-      embeddings_file: /proj/courses/statparse16/embeddings/glove.6B.200d.txt
+      embeddings_file: embeddings/glove.6B.200d.txt
       additional_labels:
         - TRACE
         - NUMBER
