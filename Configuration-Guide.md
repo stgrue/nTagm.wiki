@@ -82,4 +82,4 @@ test_data:
 # Parameters
 ## Model
 ## Data
-Three data sources must be specified: Training, development, and test data. For each of these, specify the files to load input and output sequences from. Note that all of these files must contain the same number of sequences (i.e. number of lines) and corresponding lines must have the same length (i.e. number ob tab-separated labels) in each file.
+Three data sources must be specified: `training_data`, `development_data`, and `test_data`. For each of these, specify the files to load input and output sequences from. Note that all of these files must contain the same number of sequences (i.e. number of lines) and corresponding lines must have the same length (i.e. number ob tab-separated labels) in each file.
