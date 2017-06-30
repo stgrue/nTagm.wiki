@@ -89,6 +89,62 @@ test_data:
 * The structure of the recurrent neural network.
 
 ### Inputs and Outputs
+Under `inputs`, specify a list of inputs using indices starting with 0. There are
+
+Under `outputs`
+
+A vocabulary file consists exactly one possible label in each line. If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look like this:
+
+```
+#
+$
+''
+,
+-LRB-
+-NONE-
+-RRB-
+.
+:
+CC
+CD
+DT
+EX
+FW
+IN
+JJ
+JJR
+JJS
+LS
+MD
+NN
+NNP
+NNPS
+NNS
+PDT
+POS
+PRP
+PRP$
+RB
+RBR
+RBS
+RP
+SYM
+TO
+UH
+VB
+VBD
+VBG
+VBN
+VBP
+VBZ
+WDT
+WP
+WP$
+WRB
+``
+```
+
+If, for example, you want the net to predict
 
 ### RNN parameters
 
