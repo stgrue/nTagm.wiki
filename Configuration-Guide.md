@@ -93,13 +93,9 @@ Under `inputs`, specify a list of inputs using indices starting with 0. There ar
 
 Under `outputs`
 
-A vocabulary file consists exactly one possible label in each line. If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look like this:
+A ***vocabulary file*** consists exactly one possible label in each line. If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look something like this:
 
 ```
-#
-$
-''
-,
 -LRB-
 -NONE-
 -RRB-
@@ -125,23 +121,7 @@ POS
 PRP
 PRP$
 RB
-RBR
-RBS
-RP
-SYM
-TO
-UH
-VB
-VBD
-VBG
-VBN
-VBP
-VBZ
-WDT
-WP
-WP$
-WRB
-``
+...
 ```
 
 If, for example, you want the net to predict
