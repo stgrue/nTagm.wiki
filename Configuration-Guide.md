@@ -1,6 +1,7 @@
 # Introduction
 Configuration files are written in [YAML](https://en.wikipedia.org/wiki/YAML) and have a tree-like structure. Their purpose is to specify the parameters of the model as well as the source files for training, development and testing.
 
+# Example
 A typical example of a configuration file looks like this:
 
 ```yaml
@@ -78,3 +79,7 @@ test_data:
     2: data/test/u.txt
 ```
 
+# Parameters
+## Model
+## Data
+Three data sources must be specified: Training, development, and test data. For each of these, specify the files to load input and output sequences from. Note that all of these files must contain the same number of sequences (i.e. number of lines) and corresponding lines must have the same length (i.e. number ob tab-separated labels) in each file.
