@@ -1,6 +1,8 @@
 # Introduction
 Configuration files are written in [YAML](https://en.wikipedia.org/wiki/YAML) and have a tree-like structure. Their purpose is to specify the parameters of the model as well as the source files for training, development and testing.
 
+**DISCLAIMER:** nTagm is under heavy development right now, which means the specification of the config file will almost certainly change in the future.
+
 # Example
 A typical example of a configuration file looks like this:
 
@@ -81,6 +83,7 @@ test_data:
 
 # Parameters
 ## Model
+Under `model`, the structure
 ## Data
 Three data sources must be specified: `training_data`, `development_data`, and `test_data`; for each of these, specify the files to load input and output sequences from.
 
