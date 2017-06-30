@@ -149,7 +149,12 @@ a 0.21705 0.46515 -0.46757 0.10082 1.0135 0.74845 -0.53104 -0.26256 0.16812 ...
 ```
 
 
-### RNN parameters
+### RNN and optimizer parameters
+Under `rnn`, specify the parameters of the recurrent neural network which will do the actual training:
+* `forward_layers`: A list of forward layers of the RNN. This is mandatory.
+    * `cell_class`: The type of cell to be used in this layer. Possible values are `BasicRNNCell`, `LSTMCell` and `GRUCell`. This parameter is mandatory.
+    * `num_units`: Number of neurons in this layer. Mandatory.
+    * `dropout_input_keep_prob`, `dropout_output_keep_prob`, `dropout_state_keep_prob`: Dropout that is applied to the input, output, and "recurrent output" of the cell, respectively. `1.0` means no dropout, `0.0` means complete dropout. Optional; default is `1.0` (no dropout).
 
 ## Data
 Three data sources must be specified: `training_data`, `development_data`, and `test_data`; for each of these, specify the files to load input and output sequences from.
