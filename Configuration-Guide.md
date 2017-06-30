@@ -1,3 +1,4 @@
+# Introduction
 Configuration files are written in [YAML](https://en.wikipedia.org/wiki/YAML) and have a tree-like structure. Their purpose is to specify the parameters of the model as well as the source files for training, development and testing.
 
 A typical example of a configuration file looks like this:
@@ -76,3 +77,4 @@ test_data:
     1: data/test/e.txt
     2: data/test/u.txt
 ```
+
