@@ -1,0 +1,76 @@
+A typical example of a configuration file looks like this:
+
+```
+model:
+  inputs:
+    0:
+      type: embeddings
+      embeddings_file: /proj/courses/statparse16/embeddings/glove.6B.200d.txt
+      additional_labels:
+        - TRACE
+        - NUMBER
+        - UNK
+      learn_lookups: true
+    1: data/vocab/tags.txt
+  outputs:
+    0: data/vocab/b.txt
+    1: data/vocab/e.txt
+    2: data/vocab/u.txt
+  rnn:
+    forward_layers:
+      0:
+        cell_class: LSTMCell
+        num_units: 200
+        dropout_input_keep_prob: 0.5
+        dropout_output_keep_prob: 0.5
+      1:
+        cell_class: LSTMCell
+        num_units: 100
+        dropout_output_keep_prob: 0.5
+    backward_layers:
+      0:
+        cell_class: LSTMCell
+        num_units: 200
+        dropout_input_keep_prob: 0.5
+        dropout_output_keep_prob: 0.5
+      1:
+        cell_class: LSTMCell
+        num_units: 100
+        dropout_output_keep_prob: 0.5
+  optimizer:
+    name: RMSProp
+    learning_rate: 0.0005
+    decay_factor: 0.9
+    decay_step: 30000
+
+
+training_data:
+  inputs:
+    0: data/train/tokens.txt
+    1: data/train/tags.txt
+
+  outputs:
+    0: data/train/b.txt
+    1: data/train/e.txt
+    2: data/train/u.txt 
+   
+
+development_data:
+  inputs:
+    0: data/devel/tokens.txt
+    1: data/devel/tags.txt
+  outputs:
+    0: data/devel/b.txt
+    1: data/devel/e.txt
+    2: data/devel/u.txt 
+
+
+test_data:
+  inputs:
+    0: data/test/tokens.txt
+    1: data/test/tags.txt
+  outputs:
+    0: data/test/b.txt
+    1: data/test/e.txt
+    2: data/test/u.txt
+```
