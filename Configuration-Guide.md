@@ -154,4 +154,4 @@ a 0.21705 0.46515 -0.46757 0.10082 1.0135 0.74845 -0.53104 -0.26256 0.16812 ...
 ## Data
 Three data sources must be specified: `training_data`, `development_data`, and `test_data`; for each of these, specify the files to load input and output sequences from.
 
-Note that all of these files must contain the same number of sequences (i.e. number of lines) and corresponding lines must have the same length (i.e. number ob tab-separated labels) in each file.
+All of these files must contain the same number of sequences (i.e. number of lines), corresponding lines must have the same length (i.e. number ob tab-separated labels) in each file, and the labels in the specified file for the n-th input/output must conform to the vocabulary that has been specified for that input/output under `model`.
