@@ -89,11 +89,17 @@ test_data:
 * The structure of the recurrent neural network.
 
 ### Inputs and Outputs
-Under `inputs`, specify a list of inputs using indices starting with 0. There are
+Under `inputs`, specify a list of inputs using indices starting with 0. You can then either just give a filename, specifying a vocabulary file (see below), or a more complex set of parameters:
+* `type`: Either `embeddings` or `vocabulary`. This specifies which kind of input file you want to use.
+* `embeddings_file` / `vocabulary_file`: The file specifying the vocabulary/embeddings.
+* `additional_labels`: Any special labels you want to add that are not present in the given file. If `type` is `embeddings`, these will be initialized with random values.
+' `learn_lookups`: Specify whether vector representations of labels can be trained. Either `true` or `false`. Default is `false`.
 
 Under `outputs`
 
-A ***vocabulary file*** consists exactly one possible label in each line. The program then converts the line number of each label to a one-hot encoding during training. If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look something like this:
+A ***vocabulary file*** consists exactly one possible label in each line. The program then converts the line number of each label to a one-hot encoding during training.
+
+If you want to use Penn Treebank POS tags as in input, for example, the corresponding vocabulary file would look something like this:
 ```
 -LRB-
 -NONE-
@@ -123,7 +129,9 @@ RB
 ...
 ```
 
-An ***embeddings file*** contains a label at the beginning of each line, and then several numeric values, separated by whitespace, to specify the vector that the label should be encoded as. The [GloVe vectors](https://nlp.stanford.edu/projects/glove/), for example, are stored like this:
+An ***embeddings file*** contains a label at the beginning of each line, and then several numeric values, separated by whitespace, to specify the vector that the label should be encoded as. Note that every line must have the same number of entries.
+
+The [GloVe vectors](https://nlp.stanford.edu/projects/glove/), for example, are stored like this:
 ```
 the 0.418 0.24968 -0.41242 0.1217 0.34527 -0.044457 -0.49688 -0.17862 -0.00066023 ...
 , 0.013441 0.23682 -0.16899 0.40951 0.63812 0.47709 -0.42852 -0.55641 -0.364 ...
