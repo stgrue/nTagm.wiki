@@ -95,7 +95,7 @@ Under `inputs`, specify a list of inputs using indices starting with 0. You can 
 * `additional_labels`: Any special labels you want to add that are not present in the given file. If `type` is `embeddings`, these will be initialized with random values.
 ' `learn_lookups`: Specify whether vector representations of labels can be trained. Either `true` or `false`. Default is `false`.
 
-Under `outputs`
+Under `outputs`, give a list of outputs, specifying a vocabulary file for each.
 
 A ***vocabulary file*** consists exactly one possible label in each line. The program then converts the line number of each label to a one-hot encoding during training.
 
